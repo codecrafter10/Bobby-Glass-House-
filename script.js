@@ -1,7 +1,7 @@
 /* ===== EDIT CLIENT DETAILS HERE ===== */
 const CONFIG = {
   phone: "9415440118",       // 10 digit number, e.g. "9XXXXXXXXX"
-  whatsapp: "919415440118",    // with country code, e.g. "919XXXXXXXXX"
+  whatsapp: "9336185089 ",    // with country code, e.g. "919XXXXXXXXX"
   email: "bobbyglasshouse@yahoo.co.in",       // e.g. "info@yourdomain.com"
   address: "111/479 Braham Nagar, Kanpur - 208012", // shop address
   mapLink: "https://www.google.com/maps/search/?api=1&query=Bobby+Glass+House+111%2F479+Braham+Nagar+Kanpur+208012", // Google Maps link of the shop
