@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bobby Glass House (BGH) | Car Windshield Replacement</title>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta name="description" content="Windshield and car glass replacement with doorstep service and insurance claim assistance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader" aria-hidden="true"><div class="screen"><i></i><i></i></div><b>Bobby Glass House · Since 2005</b></div>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0f7ff"/><stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <symbol id="car" viewBox="0 0 400 240">
+    <rect x="70" y="175" width="50" height="50" rx="14" fill="#0b1220"/><rect x="280" y="175" width="50" height="50" rx="14" fill="#0b1220"/>
+    <path d="M105 58 Q200 32 295 58 L325 122 Q355 130 355 158 V190 Q355 205 338 205 H62 Q45 205 45 190 V158 Q45 130 75 122Z" fill="#f1f5f9"/>
+    <path d="M122 62 Q200 46 278 62 L300 120 Q200 108 100 120Z" fill="#1e3a5f"/>
+    <path d="M72 112 l-30 -6 v20 l30 2z M328 112 l30 -6 v20 l-30 2z" fill="#cbd5e1"/>
+    <ellipse cx="92" cy="158" rx="27" ry="13" fill="#fbbf24"/><ellipse cx="308" cy="158" rx="27" ry="13" fill="#fbbf24"/>
+    <rect x="145" y="148" width="110" height="30" rx="8" fill="#1e3a5f"/>
+    <text x="200" y="169" text-anchor="middle" font-size="18" font-weight="800" fill="#fff">BGH</text>
+  </symbol>
+</svg>
+
+<div class="progress" id="progress"></div>
+
+<header id="header">
+  <a href="#home" class="logo" aria-label="Bobby Glass House home">
+    <span class="mark"><img src="assets/logo.jpg" alt="BGH logo, since 2005"></span>
+    <span class="name">Bobby Glass House<small>All Types of Car Glasses · Since 2005</small></span>
+  </a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav id="nav">
+    <a href="#services">Services</a>
+    <a href="#picker">Select Glass</a>
+    <a href="#cashless">Insurance</a>
+    <a href="#partners">Partners</a>
+    <a href="#our-glass">Our Glass</a>
+    <a href="#luxury">Luxury Cars</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#location">Location</a>
+    <a href="#contact" class="btn small">Get Quote</a>
+  </nav>
+</header>
+
+<main>
+<section class="slider" id="home" aria-roledescription="carousel" aria-label="Highlights">
+
+  <canvas id="shards" aria-hidden="true"></canvas>
+  <article class="slide s1 active">
+    <div class="copy">
+      <p class="tag">Windshield Replacement</p>
+      <h1>Cracked Windshield?<br><span>Replaced with Care.</span></h1>
+      <p>Proper removal, clean bonding and a clear view again.</p>
+      <a href="#contact" class="btn">Book Replacement</a>
+    </div>
+    <svg class="art" viewBox="0 0 400 300" role="img" aria-label="New windshield being fitted on a car">
+      <use href="#car" y="60" width="400" height="240"/>
+      <g transform="translate(0,60)"><g class="fit-glass"><path d="M122 62 Q200 46 278 62 L300 120 Q200 108 100 120Z" fill="url(#glass)" stroke="#fff" stroke-width="3"/></g></g>
+      <path class="spark" d="M320 90 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6z" fill="#fbbf24"/>
+    </svg>
+  </article>
+
+  <article class="slide s2">
+    <div class="copy">
+      <p class="tag">Cashless Insurance Facility</p>
+      <h2>Insured Car?<br><span>Claim it Cashless.</span></h2>
+      <p>We help with paperwork and approval for eligible policies.</p>
+      <a href="#cashless" class="btn">See the Process</a>
+    </div>
+    <svg class="art" viewBox="0 0 400 300" role="img" aria-label="Insurance shield with a check mark">
+      <path class="float" d="M200 30 L310 70 V150 Q305 235 200 275 Q95 235 90 150 V70Z" fill="url(#glass)" stroke="#fff" stroke-width="6"/>
+      <path class="draw" d="M145 150 L185 190 L260 110" fill="none" stroke="#0b2545" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </article>
+
+  <article class="slide s3">
+    <div class="copy">
+      <p class="tag">Doorstep Facility</p>
+      <h2>Home or Office,<br><span>We Come to You.</span></h2>
+      <p>Skip the workshop visit. Ask about doorstep fitting in your area.</p>
+      <a href="#contact" class="btn">Request a Visit</a>
+    </div>
+    <svg class="art" viewBox="0 0 400 300" role="img" aria-label="Service van driving to a customer">
+      <g class="van">
+        <path d="M50 110 H250 V220 H50Z" fill="#f1f5f9"/>
+        <path d="M250 140 H310 L345 180 V220 H250Z" fill="#fbbf24"/>
+        <path d="M262 150 H305 L328 178 H262Z" fill="url(#glass)"/>
+        <rect x="54" y="114" width="192" height="80" rx="8" fill="#4b80c4"/><image href="assets/logo.jpg" x="62" y="115" width="176" height="78"/>
+        <circle cx="105" cy="222" r="26" fill="#0b1220"/><circle cx="105" cy="222" r="10" fill="#94a3b8"/>
+        <circle cx="290" cy="222" r="26" fill="#0b1220"/><circle cx="290" cy="222" r="10" fill="#94a3b8"/>
+      </g>
+      <path class="road" d="M0 258 H400" stroke="#fff" stroke-width="5" stroke-dasharray="30 22"/>
+    </svg>
+  </article>
+
+  <button class="arrow prev" aria-label="Previous slide">&#10094;</button>
+  <button class="arrow next" aria-label="Next slide">&#10095;</button>
+  <div class="dots" id="dots"></div>
+  <p class="hint">👆 Tap the empty space to crack the glass</p>
+</section>
+
+<div class="marquee" aria-hidden="true"><div>
+  <span>Windshield Replacement ✦ Cashless Insurance ✦ Doorstep Service ✦ Claim Assistance ✦ All Car Glass ✦</span>
+  <span>Windshield Replacement ✦ Cashless Insurance ✦ Doorstep Service ✦ Claim Assistance ✦ All Car Glass ✦</span>
+</div></div>
+
+<section id="services">
+  <h2 class="title reveal">Our <span>Services</span></h2>
+  <p class="sub reveal">Everything your car glass needs, under one roof.</p>
+  <div class="grid">
+    <div class="card reveal"><div class="icon">🚗</div><h3>Car Glass Service</h3><p>Front windshield, rear glass, door and quarter glass replacement.</p></div>
+    <div class="card reveal"><div class="icon">🏠</div><h3>Doorstep Facility</h3><p>Our technician can visit your home or office in serviceable areas.</p></div>
+    <div class="card reveal"><div class="icon">🛡️</div><h3>Insurance Claim</h3><p>Guidance from claim intimation to final approval.</p></div>
+    <div class="card reveal"><div class="icon">👨‍🔧</div><h3>Skilled Workers</h3><p>Trained hands that protect your paint, dashboard and interiors.</p></div>
+    <div class="card reveal"><div class="icon">🧰</div><h3>Seal &amp; Leak Fix</h3><p>Water leakage and wind noise checks around your glass.</p></div>
+    <div class="card reveal"><div class="icon">✨</div><h3>Quality Material</h3><p>Glass and adhesive matched to your car model.</p></div>
+  </div>
+</section>
+
+<section id="picker" class="soft">
+  <h2 class="title reveal">Which Glass is <span>Broken?</span></h2>
+  <p class="sub reveal">Tap on the glass of the car. We will fill it in the form for you.</p>
+  <div class="picker reveal">
+    <svg viewBox="0 0 240 420" aria-label="Top view of a car">
+      <rect x="45" y="10" width="150" height="400" rx="60" fill="#fff" stroke="#0b2545" stroke-width="4"/>
+      <rect x="80" y="170" width="80" height="130" rx="14" fill="#e2e8f0"/>
+      <g class="part" data-part="4" tabindex="0" role="button" aria-label="Sunroof"><title>Sunroof</title><path d="M96 184 Q120 178 144 184 Q150 186 150 194 V232 Q150 240 142 240 H98 Q90 240 90 232 V194 Q90 186 96 184Z"/></g>
+      <g class="part" data-part="0" tabindex="0" role="button" aria-label="Front windshield"><title>Front windshield</title><path d="M68 108 Q120 85 172 108 L160 160 Q120 148 80 160Z"/></g>
+      <g class="part" data-part="1" tabindex="0" role="button" aria-label="Rear glass"><title>Rear glass</title><path d="M80 310 Q120 322 160 310 L170 355 Q120 375 70 355Z"/></g>
+      <g class="part" data-part="2" tabindex="0" role="button" aria-label="Front door glass"><title>Front door glass</title><path d="M51 138 L71 168 V218 H51Z M189 138 L169 168 V218 H189Z"/></g>
+      <g class="part" data-part="5" tabindex="0" role="button" aria-label="Back door glass"><title>Back door glass</title><path d="M51 225 H71 V272 H51Z M189 225 H169 V272 H189Z"/></g>
+      <g class="part" data-part="3" tabindex="0" role="button" aria-label="Quarter glass"><title>Quarter glass</title><path d="M51 278 H71 V304 L51 330Z M189 278 H169 V304 L189 330Z"/></g>
+      <text x="120" y="60" text-anchor="middle" font-size="14" fill="#0b2545">FRONT</text>
+    </svg>
+    <div class="result" aria-live="polite">
+      <h3 id="partName">Tap a glass</h3>
+      <p id="partText">Choose the damaged part on the car.</p>
+      <a href="#contact" class="btn" id="partBtn" hidden>Enquire for this glass</a>
+    </div>
+  </div>
+</section>
+
+<section id="compare">
+  <h2 class="title reveal">Cracked <span>vs</span> Clear</h2>
+  <p class="sub reveal">Drag the slider to see the difference.</p>
+  <div class="compare reveal" id="cmp">
+    <svg class="view" viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <rect width="600" height="300" fill="#7dd3fc"/><circle cx="480" cy="70" r="34" fill="#fde047"/>
+      <path d="M0 200 L150 90 L260 190 L380 110 L600 210 V300 H0Z" fill="#15803d"/>
+      <path d="M270 190 H330 L520 300 H80Z" fill="#334155"/><path d="M300 200 V300" stroke="#fff" stroke-width="6" stroke-dasharray="18 14"/>
+    </svg>
+    <svg class="cracks" viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path d="M190 130 L60 20 M190 130 L20 170 M190 130 L120 300 M190 130 L330 270 M190 130 L420 90 M190 130 L250 0 M190 130 L90 90 M145 92 L215 65 L285 112 L250 195 L160 215 L100 150 Z" fill="none" stroke="#fff" stroke-width="3"/>
+    </svg>
+    <span class="lbl l">Before</span><span class="lbl r">After</span>
+    <div class="divider"></div>
+    <input type="range" id="range" min="0" max="100" value="50" aria-label="Compare before and after">
+  </div>
+</section>
+
+<section id="wipe" class="dark">
+  <h2 class="title reveal">Wipe it <span>Clear</span></h2>
+  <p class="sub reveal">Swipe across the foggy windshield with your finger or mouse.</p>
+  <div class="wipe reveal">
+    <div class="behind"><b>Clear View. Safe Drive.</b><a href="#contact" class="btn">Get Your Quote</a></div>
+    <canvas id="fog" aria-hidden="true"></canvas>
+  </div>
+  <p class="sub"><button class="btn small" id="refog" type="button">Fog it again</button></p>
+</section>
+
+<section id="cashless" class="dark">
+  <h2 class="title reveal">Cashless <span>Insurance</span></h2>
+  <p class="sub reveal">With a cashless claim, your insurer pays the approved amount directly to the garage. You pay only deductibles and items your policy does not cover.</p>
+  <ol class="timeline" id="timeline">
+    <li class="reveal"><h3>Contact us</h3><p>Share photos of the damage and your car model.</p></li>
+    <li class="reveal"><h3>Share documents</h3><p>Policy copy, RC, driving licence and KYC (Aadhaar and PAN card).</p></li>
+    <li class="reveal"><h3>Claim intimation</h3><p>The claim is registered with your insurance company.</p></li>
+    <li class="reveal"><h3>Inspection &amp; approval</h3><p>A surveyor visits the store and inspects the vehicle.</p></li>
+    <li class="reveal"><h3>Glass replacement</h3><p>We replace the glass after the approval.</p></li>
+    <li class="reveal"><h3>Settlement &amp; delivery</h3><p>Pay the filecharge, check the fitting and drive safe.</p></li>
+  </ol>
+  <div class="docs reveal">
+    <h3>Are your documents ready?</h3>
+    <label><input type="checkbox"> Insurance policy copy</label>
+    <label><input type="checkbox"> Registration certificate (RC)</label>
+    <label><input type="checkbox"> Driving licence</label>
+    <label><input type="checkbox"> Photos of the damage</label>
+    <label><input type="checkbox"> KYC: Aadhaar card and PAN card</label>
+    <div class="bar"><i id="docBar"></i></div>
+    <p id="docText" role="status">0 of 5 ready</p>
+  </div>
+  <p class="note reveal" style="font-size:20px; font-weight:100;">For commercial vehicles, a valid Fitness Certificate and Permit are also required.</p>
+</section>
+
+<section id="partners">
+  <h2 class="title reveal">Insurance Claim <span>Partners</span></h2>
+  <p class="sub reveal">Cashless insurance tie-ups. Approval depends on your policy.</p>
+  <p class="tap-hint">👆 Tap any logo to know more</p>
+  <div class="logos"><div class="track" id="partnerTrack"></div></div>
+  <h3 class="brand-title reveal">Our Glass Brands</h3>
+  <p class="sub reveal">Ask us which brands are available for your car.</p>
+  <div class="logos"><div class="track reverse" id="brandTrack"></div></div>
+</section>
+
+<section id="our-glass" class="soft">
+  <h2 class="title reveal">Windshields <span>We Sell</span></h2>
+  <p class="sub reveal">Availability depends on your car make, model and year.</p>
+  <div class="filters reveal">
+    <button class="active" data-filter="all">All</button>
+    <button data-filter="front">Front</button>
+    <button data-filter="other">Rear &amp; Side</button>
+  </div>
+  <div class="grid" id="products"></div>
+</section>
+
+<section id="video">
+  <h2 class="title reveal">Watch the <span>Replacement</span></h2>
+  <p class="sub reveal">See how a windshield is changed, step by step.</p>
+  <div class="video-box reveal">
+    <video id="vid" controls playsinline preload="metadata" hidden>
+      <source src="assets/replacement.mp4" type="video/mp4">
+    </video>
+    <div class="demo" id="demo">
+      <svg viewBox="0 0 400 260" role="img" aria-label="Animated demonstration of windshield replacement">
+        <use href="#car" y="20" width="400" height="240"/>
+        <g transform="translate(0,20)">
+        <path d="M122 62 Q200 46 278 62 L300 120 Q200 108 100 120Z" fill="#0b1220"/>
+        <g class="old"><path d="M122 62 Q200 46 278 62 L300 120 Q200 108 100 120Z" fill="url(#glass)"/><path d="M230 58 L214 80 L238 88 L218 108 M214 80 L180 92 M238 88 L266 96" stroke="#0b2545" stroke-width="2" fill="none"/></g>
+        <path class="glue" d="M122 62 Q200 46 278 62 L300 120 Q200 108 100 120Z" fill="none" stroke="#fbbf24" stroke-width="5"/>
+        <path class="new" d="M122 62 Q200 46 278 62 L300 120 Q200 108 100 120Z" fill="url(#glass)" stroke="#fff" stroke-width="3"/>
+        </g>
+      </svg>
+      <p id="caption">1. Inspect the damage</p>
+    </div>
+  </div>
+</section>
+
+<section id="luxury">
+  <h2 class="title reveal">Luxury Car <span>Work</span></h2>
+  <p class="sub reveal">Choose a brand, then tap a car to watch our work.</p>
+  <div class="lux-filters reveal"><button class="active" data-brand="all">All</button><button data-brand="BMW">BMW</button><button data-brand="Mercedes">Mercedes</button><button data-brand="Range Rover">Range Rover</button><button data-brand="Audi">Audi</button></div>
+  <div class="lux">
+    <figure class="reveal" data-brand="BMW" data-name="BMW X1">
+      <button class="play" type="button" aria-label="Watch BMW X1 video"><video src="assets/bmw-x1.mp4" poster="assets/bmw-x1.jpg" muted loop playsinline preload="metadata"></video><span>▶ Watch with sound</span></button>
+      <figcaption>BMW X1</figcaption>
+    </figure>
+    <figure class="reveal" data-brand="Mercedes" data-name="Mercedes-Benz GLS 400d">
+      <button class="play" type="button" aria-label="Watch Mercedes-Benz GLS 400d video"><video src="assets/mercedes-gls.mp4" poster="assets/mercedes-gls.jpg" muted loop playsinline preload="metadata"></video><span>▶ Watch with sound</span></button>
+      <figcaption>Mercedes-Benz GLS 400d</figcaption>
+    </figure>
+    <figure class="reveal" data-brand="Range Rover" data-name="Range Rover">
+      <button class="play" type="button" aria-label="Watch Range Rover video"><video src="assets/range-rover.mp4" poster="assets/range-rover.jpg" muted loop playsinline preload="metadata"></video><span>▶ Watch with sound</span></button>
+      <figcaption>Range Rover</figcaption>
+    </figure>
+    <figure class="reveal" data-brand="Audi" data-name="Audi Q7">
+      <button class="play" type="button" aria-label="Watch Audi Q7 video"><video src="assets/audi-q7.mp4" poster="assets/audi-q7.jpg" muted loop playsinline preload="metadata"></video><span>▶ Watch with sound</span></button>
+      <figcaption>Audi Q7</figcaption>
+    </figure>
+  </div>
+  <dialog id="theatre" aria-label="Car work video">
+    <button class="t-close" type="button" aria-label="Close">✕</button>
+    <video id="tVideo" controls playsinline></video>
+    <h3 id="tName"></h3>
+    <div class="t-nav">
+      <button type="button" id="tPrev" aria-label="Previous car">&#10094;</button>
+      <a href="#contact" class="btn small" id="tAsk">Enquire for my car</a>
+      <button type="button" id="tNext" aria-label="Next car">&#10095;</button>
+    </div>
+  </dialog>
+</section>
+
+<section id="reviews">
+  <h2 class="title reveal">Customer <span>Video Reviews</span></h2>
+  <p class="sub reveal">Hear from our customers in their own words.</p>
+  <div class="reviews" id="reviewList"></div>
+</section>
+
+<section id="faq" class="soft">
+  <h2 class="title reveal">Common <span>Questions</span></h2>
+  <p class="sub reveal">Quick answers before you call.</p>
+  <div class="faq"><details class="reveal"><summary>Can I claim insurance for a broken windshield?</summary><p>It depends on your policy. A comprehensive or own damage cover usually includes glass, while third party only cover does not pay for your own car.</p></details><details class="reveal"><summary>Is doorstep service available?</summary><p>Share your location in the form. Our team will confirm whether we can visit your area.</p></details><details class="reveal"><summary>When can I drive after replacement?</summary><p>The adhesive needs time to cure. Our technician will tell you the safe drive away time for your car.</p></details><details class="reveal"><summary>Can a small chip be repaired?</summary><p>Send us a photo. Repair or replacement depends on the size and position of the damage.</p></details></div>
+</section>
+
+<section id="location" class="soft">
+  <h2 class="title reveal">Find <span>Us</span></h2>
+  <p class="sub reveal" id="mapText">Map location coming soon.</p>
+  <div class="map reveal">
+    <iframe id="mapFrame" title="Bobby Glass House on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen hidden></iframe>
+    <a class="btn" id="mapBtn" target="_blank" rel="noopener" hidden>📍 Open in Google Maps</a>
+  </div>
+</section>
+
+<section id="contact" class="dark">
+  <h2 class="title reveal">Send Your <span>Query</span></h2>
+  <p class="sub reveal">Fill in the form and our team will contact you.</p>
+  <div class="contact">
+    <div class="info reveal">
+      <h3>Talk to us</h3>
+      <p>📞 <a id="callLink" href="#"></a>, <a href="tel:+919336185089">9336185089</a></p>
+      <p id="addressLine">📍 <span id="address"></span></p>
+      <p>✉️ <a id="mailLink" href="#"></a></p>
+    </div>
+    <form id="form" class="reveal" novalidate>
+      <label>Full name<input name="name" autocomplete="name" required></label>
+      <label>Mobile number<input name="phone" type="tel" inputmode="numeric" autocomplete="tel" pattern="[6-9][0-9]{9}" maxlength="10" required></label>
+      <label>Car make &amp; model<input name="car" required></label>
+      <label>Service
+        <select name="service" required>
+          <option value="">Select</option><option>Front windshield</option><option>Rear glass</option><option>Door / quarter glass</option><option>Sunroof glass</option><option>Insurance claim</option><option>Leak / seal repair</option>
+        </select>
+      </label>
+      <label>Insured?<select name="insured"><option>Yes</option><option>No</option><option>Not sure</option></select></label>
+      <label class="check"><input type="checkbox" name="doorstep" value="Yes"> I need doorstep service</label>
+      <label class="full">Your query<textarea name="message" rows="3"></textarea></label>
+      <button class="btn full" type="submit">Submit Query</button>
+      <p class="status full" id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+<dialog id="info" aria-labelledby="iName">
+  <button class="i-close" type="button" aria-label="Close">✕</button>
+  <img id="iLogo" alt="">
+  <p class="i-type" id="iType"></p>
+  <h3 id="iName"></h3>
+  <p id="iText"></p>
+  <ul id="iList"></ul>
+  <a href="#contact" class="btn" id="iAsk">Enquire now</a>
+</dialog>
+</main>
+
+<footer>
+  <img class="foot-logo" src="assets/logo.jpg" alt="Bobby Glass House logo">
+  <p><b>Bobby Glass House (BGH)</b> · Since 2005</p>
+  <p>Insurance Cashless Facility · Door To Door Service</p>
+  <p>📞 <a href="tel:+919415440118">9415440118</a>, <a href="tel:+919336185089">9336185089</a></p>
+  <p>📍 111/479 Braham Nagar, Kanpur - 208012</p>
+  <p><a href="https://www.instagram.com/bobbyglasshouse" target="_blank" rel="noopener">Instagram: @bobbyglasshouse</a></p>
+  <p>© <span id="year"></span> All rights reserved.</p>
+</footer>
+
+<aside class="dev-ad">
+  <p>Website developed by <b>Zaid Ali Rizvi</b></p>
+  <span>Want a website for your business? Contact for website development.</span>
+  <div>
+    <a id="devPhone" target="_blank" rel="noopener" hidden>💬 +91 7275591869 </a>
+    <a id="devMail" href="mailto:zaidali.za2635@gmail.com">✉️ zaidali.za2635@gmail.com</a>
+  </div>
+</aside>
+
+<a class="fab wa" id="waLink" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+<button class="fab top" id="toTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
